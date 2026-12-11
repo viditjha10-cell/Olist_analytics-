@@ -16,7 +16,7 @@ An end-to-end analytics project that measures how late deliveries affect custome
 
 - **Late deliveries:** 8.1% of delivered orders arrived after the estimated date.
 - **Review impact:** On-time orders averaged 4.3 stars, compared with 2.6 stars for late orders.
-- **Regional gap:** AL had the longest average transit time at 24.5 days, and AL had the highest late rate at 24%.
+- **Regional gap:** Alagoas had the longest average transit time at 24.5 days, and Alagoas had the highest late rate at 24%.
 - **Seller performance:** 10 high-volume sellers had late rates above 25%.
 - **Delivery estimates:** Olist's estimates were accurate by an average of 19 days.
 
